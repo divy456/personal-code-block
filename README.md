@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Page Builder
 
 A creative React + TypeScript + Tailwind CSS 4 project blueprint for the assignment: users can compose a personal content page from draggable, configurable blocks and keep their work persisted in local storage.
@@ -252,3 +253,6 @@ Keep the demo to 5 to 7 minutes:
 - Replace placeholder deployment and repository links once published
 - If you want richer text editing beyond textarea, you can later swap the rich text block with a proper editor such as TipTap or Slate
 - For an assignment submission, this current approach is usually enough as long as the interaction feels polished and the architecture is clearly explained
+=======
+# personal-code-block
+>>>>>>> e345d265819863d65ecf87c0d79cb5bf6dcaf03c
